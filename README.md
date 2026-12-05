@@ -1,1 +1,1 @@
-# student-portal
+# Student Portal — вебзастосунок для обліку студентів
